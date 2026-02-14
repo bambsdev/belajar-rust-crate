@@ -1,0 +1,15 @@
+workspace = { members = ["hello", "bye"] }
+
+[package]
+name = "belajar-rust-crate"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sy-hello = { version = "0.3.0", features = ["bye"] }
+bye = { path = "bye" }
+hello = { path = "hello" }
+
+
+[dev-dependencies]
+uuid = { version = "1.8.0", features = ["v4"] }
